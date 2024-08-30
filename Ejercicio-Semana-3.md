@@ -1,4 +1,4 @@
-** Ejercicio Caso Fandroid*
+# Ejercicio Caso Fandroid
 
 ![image](https://github.com/user-attachments/assets/fffbc043-d357-40e8-968e-1cd57d2ed8a6)
 
